@@ -10,7 +10,7 @@ Read the open pull requests.
 
 ## Steps
 
-1. Run the tests.
+1. Run the tests and the linter.
 2. Update the changelog.
 3. Tag the release and sign it.
 
