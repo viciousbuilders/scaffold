@@ -12,7 +12,7 @@ Read the open pull requests.
 
 1. Run the tests.
 2. Update the changelog.
-3. Tag the release.
+3. Tag the release and sign it.
 
 ## When you finish
 
