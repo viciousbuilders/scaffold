@@ -1,0 +1,19 @@
+---
+name: sync-test-checklist
+description: Temporary skill for testing repo updates. Safe to delete.
+---
+# Release checklist
+
+## Before you start
+
+Read the open pull requests.
+
+## Steps
+
+1. Run the tests.
+2. Update the changelog.
+3. Tag the release.
+
+## When you finish
+
+Post the release link in the team channel.
