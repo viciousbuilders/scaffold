@@ -17,4 +17,4 @@ Read the open pull requests.
 ## When you finish
 
 Post the release link in the team channel.
-Also update the status page.
+Also update the status page and the wiki.
