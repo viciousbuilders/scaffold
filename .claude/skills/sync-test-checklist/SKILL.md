@@ -10,7 +10,7 @@ Read the open pull requests and the open issues.
 
 ## Steps
 
-1. Run the tests.
+1. Run the tests twice.
 2. Update the changelog and the docs.
 3. Tag the release and sign it.
 
